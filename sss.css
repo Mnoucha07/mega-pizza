@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background-position: center;
+background-color: aliceblue;
+  text-align: center;
+}
+.images {
+    margin: auto;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 5px 10px 15px #ff0000 ;
+
+}
